@@ -1,7 +1,7 @@
 cask "agate" do
   # version and sha256 are rewritten by xmas/Agate's Scripts/release.sh.
-  version "0.1.25"
-  sha256 "a45b834cf58bd6b1ed86c9e332f388f759e6c74c321be2f1522857facf004001"
+  version "0.1.26"
+  sha256 "429fe972874321bf4de8a2dfe53485c2bcf461390b955c49d26427dfaeebe96c"
 
   url "https://github.com/xmas/homebrew-xmas/releases/download/agate-v#{version}/Agate-#{version}.dmg"
   name "Agate"
