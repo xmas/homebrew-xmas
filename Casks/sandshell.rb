@@ -1,7 +1,7 @@
 cask "sandshell" do
   # version and sha256 are rewritten by xmas/sandshell's scripts/release.sh.
-  version "0.2.75"
-  sha256 "96c86f6ab757ea7844ee340cee0989fdc0963bfd659e8e5f36c421a7ac59e716"
+  version "0.2.76"
+  sha256 "8b6082e6273d162a6fab0db4eb581ca399fc2d418bc2797dc8ee42d42a7cfefb"
 
   url "https://github.com/xmas/homebrew-xmas/releases/download/sandshell-v#{version}/Sandshell-#{version}.dmg"
   name "Sandshell"
